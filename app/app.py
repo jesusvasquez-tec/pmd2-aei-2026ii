@@ -343,7 +343,7 @@ df_pronostico = pd.DataFrame(data_pronostico)
 TOTAL_PRONOSTICO = df_pronostico["Pronóstico 4S (Und.)"].sum()
 
 data_comparacion = [
-    {"Métrica": "Contactos WhatsApp", "Política Actual": 600, "Solución Óptima": 418, "Unidad": "contactos"},
+    {"Métrica": "Contactos WhatsApp", "Política Actual": 600, "Solución Óptima": 438, "Unidad": "contactos"},
     {"Métrica": "Contactos Llamada", "Política Actual": 0, "Solución Óptima": 0, "Unidad": "contactos"},
     {"Métrica": "Unidades a Reponer", "Política Actual": 804, "Solución Óptima": 1333, "Unidad": "unidades"},
     {"Métrica": "Valor Retención (6m)", "Política Actual": -277.85, "Solución Óptima": 599.67, "Unidad": "S/"},
