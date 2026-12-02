@@ -343,7 +343,7 @@ df_pronostico = pd.DataFrame(data_pronostico)
 TOTAL_PRONOSTICO = df_pronostico["Pronóstico 4S (Und.)"].sum()
 
 data_comparacion = [
-    {"Métrica": "Contactos WhatsApp", "Política Actual": 600, "Solución Óptima": 438, "Unidad": "contactos"},
+    {"Métrica": "Contactos WhatsApp", "Política Actual": 600, "Solución Óptima": 413, "Unidad": "contactos"},
     {"Métrica": "Contactos Llamada", "Política Actual": 0, "Solución Óptima": 0, "Unidad": "contactos"},
     {"Métrica": "Unidades a Reponer", "Política Actual": 804, "Solución Óptima": 1333, "Unidad": "unidades"},
     {"Métrica": "Valor Retención (6m)", "Política Actual": -277.85, "Solución Óptima": 599.67, "Unidad": "S/"},
@@ -483,7 +483,7 @@ if pagina_actual == "Resumen":
     with col1:
         st.metric("Mejora en Operación (4s)", "+12.0%", "S/ 3,594.84 adicionales")
     with col2:
-        st.metric("Contactos WhatsApp", "438", "vs 600 de la política original")
+        st.metric("Contactos WhatsApp", "413", "vs 600 de la política original")
     with col3:
         st.metric("Unidades a Reponer", "1,333", "Respetando tope de almacén")
     with col4:
@@ -657,7 +657,7 @@ elif pagina_actual == "Gobierno y Procesos":
         with col3:
             st.metric("Cartera Elegible Real", "1,043")
         with col4:
-            st.metric("Contactados por el Modelo", "438", "+100% Cumplimiento")
+            st.metric("Contactados por el Modelo", "413", "+100% Cumplimiento")
         
         st.markdown('<div class="danger-box">', unsafe_allow_html=True)
         st.markdown("""
