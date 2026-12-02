@@ -483,7 +483,7 @@ if pagina_actual == "Resumen":
     with col1:
         st.metric("Mejora en Operación (4s)", "+12.0%", "S/ 3,594.84 adicionales")
     with col2:
-        st.metric("Contactos WhatsApp", "418", "vs 600 de la política original")
+        st.metric("Contactos WhatsApp", "438", "vs 600 de la política original")
     with col3:
         st.metric("Unidades a Reponer", "1,333", "Respetando tope de almacén")
     with col4:
@@ -657,7 +657,7 @@ elif pagina_actual == "Gobierno y Procesos":
         with col3:
             st.metric("Cartera Elegible Real", "1,043")
         with col4:
-            st.metric("Contactados por el Modelo", "418", "+100% Cumplimiento")
+            st.metric("Contactados por el Modelo", "438", "+100% Cumplimiento")
         
         st.markdown('<div class="danger-box">', unsafe_allow_html=True)
         st.markdown("""
